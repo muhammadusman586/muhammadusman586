@@ -12,20 +12,35 @@
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript" />
-<img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript" />
-<img src="https://skillicons.dev/icons?i=py" width="48" alt="Python" title="Python" />
-<img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React" />
-<img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" title="Next.js" />
-<img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" title="Tailwind CSS" />
-<img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" title="Node.js" />
-<img src="https://skillicons.dev/icons?i=express" width="48" alt="Express" title="Express" />
-<img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" title="PostgreSQL" />
-<img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB" title="MongoDB" />
-<img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" title="Docker" />
-<img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git" />
+### AI & Agentic Engineering
 
-<p><img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMjIuMjgyIDkuODIxYTYgNiAwIDAgMC0uNTE2LTQuOTEgNi4wNSA2LjA1IDAgMCAwLTYuNTEtMi45QTYuMDY1IDYuMDY1IDAgMCAwIDQuOTgxIDQuMThhNiA2IDAgMCAwLTMuOTk4IDIuOSA2LjA1IDYuMDUgMCAwIDAgLjc0MyA3LjA5NyA1Ljk4IDUuOTggMCAwIDAgLjUxIDQuOTExIDYuMDUgNi4wNSAwIDAgMCA2LjUxNSAyLjlBNiA2IDAgMCAwIDEzLjI2IDI0YTYuMDYgNi4wNiAwIDAgMCA1Ljc3Mi00LjIwNiA2IDYgMCAwIDAgMy45OTctMi45IDYuMDYgNi4wNiAwIDAgMC0uNzQ3LTcuMDczTTEzLjI2IDIyLjQzYTQuNDggNC40OCAwIDAgMS0yLjg3Ni0xLjA0bC4xNDEtLjA4MSA0Ljc3OS0yLjc1OGEuOC44IDAgMCAwIC4zOTItLjY4MXYtNi43MzdsMi4wMiAxLjE2OGEuMDcuMDcgMCAwIDEgLjAzOC4wNTJ2NS41ODNhNC41MDQgNC41MDQgMCAwIDEtNC40OTQgNC40OTRNMy42IDE4LjMwNGE0LjQ3IDQuNDcgMCAwIDEtLjUzNS0zLjAxNGwuMTQyLjA4NSA0Ljc4MyAyLjc1OWEuNzcuNzcgMCAwIDAgLjc4IDBsNS44NDMtMy4zNjl2Mi4zMzJhLjA4LjA4IDAgMCAxLS4wMzMuMDYyTDkuNzQgMTkuOTVhNC41IDQuNSAwIDAgMS02LjE0LTEuNjQ2TTIuMzQgNy44OTZhNC41IDQuNSAwIDAgMSAyLjM2Ni0xLjk3M1YxMS42YS43Ny43NyAwIDAgMCAuMzg4LjY3N2w1LjgxNSAzLjM1NC0yLjAyIDEuMTY4YS4wOC4wOCAwIDAgMS0uMDcxIDBsLTQuODMtMi43ODZBNC41MDQgNC41MDQgMCAwIDEgMi4zNCA3Ljg3MnptMTYuNTk3IDMuODU1LTUuODMzLTMuMzg3TDE1LjExOSA3LjJhLjA4LjA4IDAgMCAxIC4wNzEgMGw0LjgzIDIuNzkxYTQuNDk0IDQuNDk0IDAgMCAxLS42NzYgOC4xMDV2LTUuNjc4YS43OS43OSAwIDAgMC0uNDA3LS42NjdtMi4wMS0zLjAyMy0uMTQxLS4wODUtNC43NzQtMi43ODJhLjc4Ljc4IDAgMCAwLS43ODUgMEw5LjQwOSA5LjIzVjYuODk3YS4wNy4wNyAwIDAgMSAuMDI4LS4wNjFsNC44My0yLjc4N2E0LjUgNC41IDAgMCAxIDYuNjggNC42NnptLTEyLjY0IDQuMTM1LTIuMDItMS4xNjRhLjA4LjA4IDAgMCAxLS4wMzgtLjA1N1Y2LjA3NWE0LjUgNC41IDAgMCAxIDcuMzc1LTMuNDUzbC0uMTQyLjA4TDguNzA0IDUuNDZhLjguOCAwIDAgMC0uMzkzLjY4MXptMS4wOTctMi4zNjUgMi42MDItMS41IDIuNjA3IDEuNXYyLjk5OWwtMi41OTcgMS41LTIuNjA3LTEuNVoiLz48L3N2Zz4=" alt="OpenAI" title="OpenAI" /> <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel AI SDK" title="Vercel AI SDK" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" title="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" title="LangGraph" /> <img src="https://img.shields.io/badge/Trigger.dev-41FF54?style=flat-square" alt="Trigger.dev" title="Trigger.dev" /></p>
+LLM products, agent workflows, MCP servers and retrieval, with guardrails and human review.
+
+<p><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" title="Claude" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMjIuMjgyIDkuODIxYTYgNiAwIDAgMC0uNTE2LTQuOTEgNi4wNSA2LjA1IDAgMCAwLTYuNTEtMi45QTYuMDY1IDYuMDY1IDAgMCAwIDQuOTgxIDQuMThhNiA2IDAgMCAwLTMuOTk4IDIuOSA2LjA1IDYuMDUgMCAwIDAgLjc0MyA3LjA5NyA1Ljk4IDUuOTggMCAwIDAgLjUxIDQuOTExIDYuMDUgNi4wNSAwIDAgMCA2LjUxNSAyLjlBNiA2IDAgMCAwIDEzLjI2IDI0YTYuMDYgNi4wNiAwIDAgMCA1Ljc3Mi00LjIwNiA2IDYgMCAwIDAgMy45OTctMi45IDYuMDYgNi4wNiAwIDAgMC0uNzQ3LTcuMDczTTEzLjI2IDIyLjQzYTQuNDggNC40OCAwIDAgMS0yLjg3Ni0xLjA0bC4xNDEtLjA4MSA0Ljc3OS0yLjc1OGEuOC44IDAgMCAwIC4zOTItLjY4MXYtNi43MzdsMi4wMiAxLjE2OGEuMDcuMDcgMCAwIDEgLjAzOC4wNTJ2NS41ODNhNC41MDQgNC41MDQgMCAwIDEtNC40OTQgNC40OTRNMy42IDE4LjMwNGE0LjQ3IDQuNDcgMCAwIDEtLjUzNS0zLjAxNGwuMTQyLjA4NSA0Ljc4MyAyLjc1OWEuNzcuNzcgMCAwIDAgLjc4IDBsNS44NDMtMy4zNjl2Mi4zMzJhLjA4LjA4IDAgMCAxLS4wMzMuMDYyTDkuNzQgMTkuOTVhNC41IDQuNSAwIDAgMS02LjE0LTEuNjQ2TTIuMzQgNy44OTZhNC41IDQuNSAwIDAgMSAyLjM2Ni0xLjk3M1YxMS42YS43Ny43NyAwIDAgMCAuMzg4LjY3N2w1LjgxNSAzLjM1NC0yLjAyIDEuMTY4YS4wOC4wOCAwIDAgMS0uMDcxIDBsLTQuODMtMi43ODZBNC41MDQgNC41MDQgMCAwIDEgMi4zNCA3Ljg3MnptMTYuNTk3IDMuODU1LTUuODMzLTMuMzg3TDE1LjExOSA3LjJhLjA4LjA4IDAgMCAxIC4wNzEgMGw0LjgzIDIuNzkxYTQuNDk0IDQuNDk0IDAgMCAxLS42NzYgOC4xMDV2LTUuNjc4YS43OS43OSAwIDAgMC0uNDA3LS42NjdtMi4wMS0zLjAyMy0uMTQxLS4wODUtNC43NzQtMi43ODJhLjc4Ljc4IDAgMCAwLS43ODUgMEw5LjQwOSA5LjIzVjYuODk3YS4wNy4wNyAwIDAgMSAuMDI4LS4wNjFsNC44My0yLjc4N2E0LjUgNC41IDAgMCAxIDYuNjggNC42NnptLTEyLjY0IDQuMTM1LTIuMDItMS4xNjRhLjA4LjA4IDAgMCAxLS4wMzgtLjA1N1Y2LjA3NWE0LjUgNC41IDAgMCAxIDcuMzc1LTMuNDUzbC0uMTQyLjA4TDguNzA0IDUuNDZhLjguOCAwIDAgMC0uMzkzLjY4MXptMS4wOTctMi4zNjUgMi42MDItMS41IDIuNjA3IDEuNXYyLjk5OWwtMi41OTcgMS41LTIuNjA3LTEuNVoiLz48L3N2Zz4=" alt="OpenAI" title="OpenAI" /> <img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" title="Model Context Protocol" /> <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel AI SDK" title="Vercel AI SDK" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" title="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" title="LangGraph" /> <img src="https://img.shields.io/badge/Trigger.dev-41FF54?style=flat-square" alt="Trigger.dev" title="Trigger.dev" /></p>
+
+### Frontend
+
+Fast, accessible, type-safe web apps and reusable component libraries.
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,astro,redux,pinia,tailwind,materialui,bootstrap,figma&perline=12" alt="TypeScript, JavaScript, React, Next.js, Vue, Astro, Redux, Pinia, Tailwind CSS, Material UI, Bootstrap, Figma" />
+
+<p><img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" title="shadcn/ui" /> <img src="https://img.shields.io/badge/Redux_Saga-86D46B?style=flat-square&logo=reduxsaga&logoColor=white" alt="Redux Saga" title="Redux Saga" /></p>
+
+### Backend & APIs
+
+REST APIs and microservices, auth and RBAC, data modelling, caching and integrations.
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,py,postgres,mysql,mongodb,dynamodb,prisma,sequelize,redis&perline=12" alt="Node.js, Express, NestJS, Python, PostgreSQL, MySQL, MongoDB, DynamoDB, Prisma, Sequelize, Redis" />
+
+<p><img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" title="Fastify" /> <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" title="Mongoose" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" title="JWT" /></p>
+
+### Cloud & DevOps
+
+Infrastructure as code, containers, CI/CD and automated testing.
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,firebase,docker,nginx,githubactions,gitlab,jenkins,jest,git&perline=12" alt="AWS, Google Cloud, Azure, Firebase, Docker, Nginx, GitHub Actions, GitLab CI/CD, Jenkins, Jest, Git" />
+
+<p><img src="https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square" alt="AWS CDK" title="AWS CDK" /> <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy" title="Caddy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/playwright/playwright-original.svg" height="20" alt="" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" title="Playwright" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" title="Jira" /></p>
 
 <br/>
 
